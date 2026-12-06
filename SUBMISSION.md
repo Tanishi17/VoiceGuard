@@ -5,8 +5,8 @@
 
 **Candidate Name:** Tanishi Dubey
 **Institution & Roll Identifier:** Vellore Institute of Technology — 23BSA10212
-**GitHub Repository Link:** [Enter repository URL]
-**Target Commit Hash:** [Enter frozen commit SHA]
+**GitHub Repository Link:** https://github.com/Tanishi17/VoiceGuard
+**Target Commit Hash:** To be provided in coordinator submission.
 
 ## 1. Problem Definition
 
